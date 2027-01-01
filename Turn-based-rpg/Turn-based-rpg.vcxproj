@@ -123,7 +123,11 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="initialsetup.cpp" />
     <ClCompile Include="Turn-based-rpg.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="initialsetup.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">

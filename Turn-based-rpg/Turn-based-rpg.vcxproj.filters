@@ -18,5 +18,13 @@
     <ClCompile Include="Turn-based-rpg.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
+    <ClCompile Include="initialsetup.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="initialsetup.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
   </ItemGroup>
 </Project>

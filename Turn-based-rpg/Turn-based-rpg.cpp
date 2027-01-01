@@ -1,20 +1,26 @@
-// Turn-based-rpg.cpp : This file contains the 'main' function. Program execution begins and ends there.
-//
-
+#include "initialsetup.h"
 #include <iostream>
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    gamesetup();
+    //player stats
+    int current_player_hp{ playerStats::hp };
+    int current_player_atk{ playerStats::atk };
+    int current_player_def{ playerStats::def };
+    int current_player_mana{ playerStats::mana };
+    double current_player_crit{ playerStats::crit};
+    std::string player_name{ getUserName() };
+    //enemy stats
+    int current_enemy_hp{ enemyStats::hp };
+    int current_enemy_atk{ enemyStats::atk };
+    int current_enemy_def{ enemyStats::def };
+    int current_enemy_mana{ enemyStats::mana };
+    double current_enemy_crit{ enemyStats::crit };
+    
+    //main game loop
+
+    
 }
 
-// Run program: Ctrl + F5 or Debug > Start Without Debugging menu
-// Debug program: F5 or Debug > Start Debugging menu
 
-// Tips for Getting Started: 
-//   1. Use the Solution Explorer window to add/manage files
-//   2. Use the Team Explorer window to connect to source control
-//   3. Use the Output window to see build output and other messages
-//   4. Use the Error List window to view errors
-//   5. Go to Project > Add New Item to create new code files, or Project > Add Existing Item to add existing code files to the project
-//   6. In the future, to open this project again, go to File > Open > Project and select the .sln file
